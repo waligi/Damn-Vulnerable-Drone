@@ -341,7 +341,7 @@ if [[ "$wifi_simulation" == "y" ]]; then
     echo -e "${CYAN}------------------------------------------------------"
     echo -e "${CYAN}[+] Damn Vulnerable Drone Lab Environment is running..."
     echo -e "${CYAN}[+] Log file: dvd.log"
-    echo -e "${CYAN}[+] Simulator: http://localhost:8000"
+    echo -e "${CYAN}[+] Simulator: http://localhost:8800"
     echo -e "${CYAN}------------------------------------------------------${NC}"
 
     echo -e "${CYAN}[+] Fetching Docker Compose logs...${NC}"
@@ -366,7 +366,7 @@ elif [[ "$wifi_simulation" == "n" ]]; then
     echo -e "${CYAN}------------------------------------------------------"
     echo -e "${CYAN}[+] Damn Vulnerable Drone Lab Environment is running..."
     echo -e "${CYAN}[+] Log file: dvd.log"
-    echo -e "${CYAN}[+] Simulator: http://localhost:8000"
+    echo -e "${CYAN}[+] Simulator: http://localhost:8800"
     echo -e "${CYAN}------------------------------------------------------${NC}"
 
     echo -e "${CYAN}[+] Fetching Docker Compose logs...${NC}"
