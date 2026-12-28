@@ -75,7 +75,7 @@ services:
       dockerfile: ./simulator/Dockerfile
     ports:
       - "8080:8080" # gzweb
-      - "8000:8000" # simulator mgmt
+      - "8800:8000" # simulator mgmt (host port 8800 -> container port 8000)
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
       - ./simulator/mgmt:/Simulator/mgmt
